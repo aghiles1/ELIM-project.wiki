@@ -18,6 +18,6 @@ L'application **ShroomGo** permet à ses utilisateurs de s'orienter vers les zon
 
 ### Choix techniques, justifications, faisabilité
 
-Nous avons choisis de développer notre application sous androïde natif, afin d'avoir les meilleurs performance possible et éventuellement donner une certaine charge de calcule à l'appareil de l'utilisateur.
+Nous avons choisi de développer notre application sous androïd natif, afin d'avoir les meilleures performances possibles et éventuellement donner une certaine charge de calcul à l'appareil de l'utilisateur.
 En ce qui concerne le traitement des données, dans notre cas des données GPS, nous allons les classifier en utilisant l'algorithme K-means. C'est un algorithme très efficace et qui se prête bien à notre cas.
 Nous allons stocker les informations sur un serveur (Docker ou physique). La communication se fera à l'aide d'une API REST, c'est une architecture simple qui remplira amplement nos besoins.

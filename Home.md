@@ -15,3 +15,9 @@ L'application **ShroomGo** permet à ses utilisateurs de s'orienter vers les zon
 * Collecte d’infos : Capteur GPS du téléphone pour avoir la position exacte du champignon
 * Stockage et traitements (Alglib, Services in the cloud)
 * Retour d’info vers l’usager (texte ok, pas à travailler outre mesure)
+
+### Choix techniques, justifications, faisabilité
+
+Nous avons choisis de développer notre application sous androïde natif, afin d'avoir les meilleurs performance possible et éventuellement donner une certaine charge de calcule à l'appareil de l'utilisateur.
+En ce qui concerne le traitement des données, dans notre cas des données GPS, nous allons les classifier en utilisant l'algorithme K-means. C'est un algorithme très efficace et qui se prête bien à notre cas.
+Nous allons stocker les informations sur un serveur (Docker ou physique). La communication se fera à l'aide d'une API REST, c'est une architecture simple qui remplira amplement nos besoins.

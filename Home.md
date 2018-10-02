@@ -1,1 +1,1 @@
-Welcome to the ELIM-project wiki!
+# Ceci est le wiki du projet ELIM réalisé par Pierre BONNY, Aghiles DZIRI et Ken ROULAMELLAH

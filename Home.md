@@ -2,6 +2,10 @@
 
 Ceci est le wiki du projet ELIM réalisé par Pierre BONNY, Aghiles DZIRI et Ken ROULAMELLAH
 
+<p align="center"> 
+<img src="https://github.com/aghiles1/ELIM-project/blob/master/shroomGo.png" width="300">
+</p>
+
 ### Description de l'application :
 
 L'application **MushroomGo** permet à ses utilisateurs de s'orienter vers les zones où ils auront le plus de chances de trouver des champignons. 

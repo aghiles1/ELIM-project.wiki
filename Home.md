@@ -28,6 +28,12 @@ Nous avons choisi de développer notre application sous React Native, afin d'avo
 En ce qui concerne le traitement des données, dans notre cas des données GPS, nous allons les classifier en utilisant l'algorithme K-means. C'est un algorithme très efficace et qui se prête bien à notre cas.
 Nous allons stocker les informations sur un serveur (Docker ou physique). La communication se fera à l'aide d'une API REST, c'est une architecture simple qui remplira amplement nos besoins.
 
+
+
+<p align="center"> 
+<img src="https://github.com/aghiles1/ELIM-project/blob/master/k-means.png" width="500">
+</p>
+
 ### Approche agile
 * Premier Sprint : Avoir les fonctionnalités de base de l'application, visionner la carte, création de compte et visionnage de zone sur la carte.
 * Deuxième Sprint : Pouvoir partager une localisation de champignons non dégradée par K-MEANS à tous les amis directs ou indirects de l'utilisateur.

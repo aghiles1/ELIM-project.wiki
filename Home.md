@@ -29,8 +29,9 @@ En ce qui concerne le traitement des données, dans notre cas des données GPS, 
 Nous allons stocker les informations sur un serveur (Docker ou physique). La communication se fera à l'aide d'une API REST, c'est une architecture simple qui remplira amplement nos besoins.
 
 ### Approche agile
-* Premier Sprint : Pouvoir partager une localisation de champignons non dégradée par K-MEANS à tous les amis directs ou indirects de l'utilisateur.
-* Deuxième Sprint : Pouvoir dégrader l'information par un K-Means en fonction du degré d'amitié de l'utilisateur
-* Troisième sprint : Pouvoir détecter le type de champignon pris en photo et la partager via l'application pour attester de la véracité de la découverte.
+* Premier Sprint : Avoir les fonctionnalités de base de l'application, visionner la carte, création de compte et visionnage de zone sur la carte.
+* Deuxième Sprint : Pouvoir partager une localisation de champignons non dégradée par K-MEANS à tous les amis directs ou indirects de l'utilisateur.
+* Troisième Sprint : Pouvoir dégrader l'information par un K-Means en fonction du degré d'amitié de l'utilisateur
+* quatrième sprint (optionnel) : Pouvoir détecter le type de champignon pris en photo et la partager via l'application pour attester de la véracité de la découverte.
  
 Nous n'assurons pas la réalisation du troisième sprint. Cela dépendra de notre avancée dans le projet.

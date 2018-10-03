@@ -34,4 +34,4 @@ Nous allons stocker les informations sur un serveur (Docker ou physique). La com
 * Troisième Sprint : Pouvoir dégrader l'information par un K-Means en fonction du degré d'amitié de l'utilisateur
 * Quatrième sprint (optionnel) : Pouvoir détecter le type de champignon pris en photo et la partager via l'application pour attester de la véracité de la découverte.
  
-Nous n'assurons pas la réalisation du troisième sprint. Cela dépendra de notre avancée dans le projet.
+Nous n'assurons pas la réalisation du quatrième sprint. Cela dépendra de notre avancée dans le projet.

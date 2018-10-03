@@ -31,4 +31,5 @@ Nous allons stocker les informations sur un serveur (Docker ou physique). La com
 ### Approche agile
 * Premier Sprint : Pouvoir partager une localisation de champignons non dégradée par K-MEANS à tous les amis directs ou indirects de l'utilisateur.
 * Deuxième Sprint : Pouvoir dégrader l'information par un K-Means en fonction du degré d'amitié de l'utilisateur
-* Troisième sprint : Pouvoir détecter le type de champignon pris en photo et la partager via l'application pour attester de la véracité de la découverte
+* Troisième sprint : Pouvoir détecter le type de champignon pris en photo et la partager via l'application pour attester de la véracité de la découverte. 
+Nous n'assurons pas la réalisation du troisième sprint. Cela dépendra de notre avancée dans le projet.

@@ -31,7 +31,7 @@ Nous allons stocker les informations sur un serveur (Docker ou physique). La com
 
 
 <p align="center"> 
-<img src="https://github.com/aghiles1/ELIM-project/blob/master/k-means.png" height="700">
+<img src="https://github.com/aghiles1/ELIM-project/blob/master/k-means.png" height="550">
 </p>
 
 ### Approche agile

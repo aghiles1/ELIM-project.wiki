@@ -27,3 +27,8 @@ L'application **ShroomGo** permet à ses utilisateurs de s'orienter vers les zon
 Nous avons choisi de développer notre application sous React Native, afin d'avoir les meilleures performances possibles et éventuellement donner une certaine charge de calcul à l'appareil de l'utilisateur.
 En ce qui concerne le traitement des données, dans notre cas des données GPS, nous allons les classifier en utilisant l'algorithme K-means. C'est un algorithme très efficace et qui se prête bien à notre cas.
 Nous allons stocker les informations sur un serveur (Docker ou physique). La communication se fera à l'aide d'une API REST, c'est une architecture simple qui remplira amplement nos besoins.
+
+### Approche agile
+* Premier Sprint : Pouvoir partager une localisation de champignons non dégradée par K-MEANS à tous les amis directs ou indirects de l'utilisateur.
+* Deuxième Sprint : Pouvoir dégrader l'information par un K-Means en fonction du degré d'amitié de l'utilisateur
+* Troisième sprint : Pouvoir détecter le type de champignon pris en photo et la partager via l'application pour attester de la véracité de la découverte

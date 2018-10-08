@@ -12,14 +12,6 @@ L'application **ShroomGo** permet à ses utilisateurs de s'orienter vers les zon
 
 **ShroomGo** repose sur l'échange des connaissances sur différents coins à champignons. Le principe est le suivant : un cueilleur se rend dans l'un d'eux et il y trouve un champignon. Il l'indique via l'application et l'information est alors disponible pour tous les utilisateurs qui sont reliés avec lui de près ou de loin. Tous les amis de l'utilisateur peuvent dès lors accéder à une localisation très précise du champignon. Ensuite les amis des amis peuvent à leur tour y accéder mais l'information est alors dégradée en élargissant la zone où le champignon a été trouvé. Ainsi les cueilleurs à la recherche de nouveaux coins peuvent orienter leurs recherches et ceux qui partagent l'information ne risquent pas de voir le leur envahi par d'autres. 
 
-### Choix techniques, justifications, faisabilité
-
-Nous avons choisi de développer notre application sous React Native, afin d'avoir les meilleures performances possibles et éventuellement donner une certaine charge de calcul à l'appareil de l'utilisateur. En effet ce framework permet d'utiliser les composants natifs du téléphone et donc de mieux profiter de leur performance.
-En ce qui concerne le traitement des données, dans notre cas des données GPS, nous allons les classifier en utilisant l'algorithme K-means. C'est un algorithme très efficace et qui se prête bien à notre cas.
-Nous allons stocker les informations sur un serveur (Docker ou physique). La communication se fera à l'aide d'une API REST, c'est une architecture simple qui remplira amplement nos besoins.
-
-
-
 <p align="center"> 
 <img src="https://github.com/aghiles1/ELIM-project/blob/master/k-means.png" height="550">
 </p>

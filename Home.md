@@ -13,7 +13,7 @@ Ceci est le wiki du projet ELIM réalisé par Pierre BONNY, Aghiles DZIRI et Ken
 * Pierre BONNY SI5 [IHM] pierre.bonny@etu.univ-cotedazur.fr
 
 ## Liens vers les autres pages
-[**architecture fonctionnelle**](https://github.com/aghiles1/ELIM-project/wiki/architecture-fonctionnelle)
+[**Architecture fonctionnelle**](https://github.com/aghiles1/ELIM-project/wiki/architecture-fonctionnelle)
 
 [**Description des outils**](https://github.com/aghiles1/ELIM-project/wiki/Description-des-outils)
 

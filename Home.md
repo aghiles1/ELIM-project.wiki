@@ -8,7 +8,7 @@ Ceci est le wiki du projet ELIM réalisé par Pierre BONNY, Aghiles DZIRI et Ken
 </p>
 
 ## Equipe 
-* Aghiles DZIRI SI5 [IAM] aghiles.dziri@etu.unice.fr
+* Aghiles DZIRI SI5 [IAM] aghiles.dziri@etu.univ-cotedazur.fr
 * Ken ROULAMELLAH SI5 [IHM] ken.roulamellah@etu.univ-cotedazur.fr
 * Pierre BONNY SI5 [IHM] pierre.bonny@etu.univ-cotedazur.fr
 

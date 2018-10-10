@@ -7,7 +7,7 @@
 ## **Diagramme de flux de données**
 <img src="https://github.com/aghiles1/ELIM-project/blob/master/assets/diagramme_de_flux_de_donnees.png">
 
-* L'information sur une découverte de champignon est composée de sa coordonnée GPS, de la liste des amis à qui partager l'information et d'une chaine de caractères représentant son espèce ou d'une photo à identifier. Ensuite nous donnerons à notre algorithme de traitement une coordonnée gps  ou des zones à champignon préalablement calculées. Une zone à champignon sera composée d'un point GPS représentant le centre de la zone, d'un rayon en kilomètres et d'une espèce de champignon (chaine de caractères ou photo traitée) 
+* L'information sur une découverte de champignon est composée de sa coordonnée GPS, de la liste des amis à qui partager l'information et d'une chaine de caractères représentant son espèce ou d'une photo à identifier. Ensuite nous donnerons à notre algorithme de traitement une coordonnée GPS  ou des zones à champignon préalablement calculées. Une zone à champignon sera composée d'un point GPS représentant le centre de la zone, d'un rayon en kilomètres et d'une espèce de champignon (chaine de caractères ou photo traitée). A noter que l'utilisateur peut demander la localisation de tous les types de champignons, à ce moment l'algorithme de K-MEANS prendra en compte toutes les espèces pour faire les zones. L'utilisateur pourra savoir en cliquant sur une zone, quelles espèces sont présentes.
 
 ## **Les collectes d'informations**
 #### Capteurs utilisés 
@@ -41,4 +41,3 @@ Nous avons donc opté pour la deuxième solution pour le gain de temps que cela 
 Nous utilisons l'algorithme **K-means** pour la propagation de données, càd que quand un utilisateur partage avec un ami la position des champignons nous allons flouter les données. Cette dégradation de données s'accentue selon le degré d’amitié entre deux personne. Ex (voirs la figure et le scénario).
 
 ## **Interface utilisateur**
-Dans l'interface utilisateur une carte sera afficher. Cette carte contiendra les zones où se trouvent les champignons avec un code couleur pour indiquer l'espèce. Bien sûr l'interface permettra aussi le partage de positions avec des amis sur l'application.

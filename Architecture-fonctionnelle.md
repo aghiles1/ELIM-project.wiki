@@ -10,24 +10,24 @@
 <ul>
     <li>GPS</li>
     <ul>
-        <li>Le gps va être utilisé pour récupérer les positions où les champignons sont trouvé </li>
+        <li>Le gps va être utilisé pour récupérer les positions où les champignons sont trouvés </li>
     </ul>
-    <li>Eventuellement la camera</li>
+    <li>Éventuellement la camera</li>
     <ul>
         <li>La caméra peut être utilisée par la suite pour permettre la reconnaissance de l’espèce des champignons</li>
     </ul>
 </ul>
 
 #### Les traitements associés pour rendre l'information utilisable
-* Pour le gps il faut faire un traitement avec l'algorithme K-means pour mettre en place des zones selon le degré d'amitié
-* Pour la caméra des images seront utilisées pour les reconnaitres avec un algorithme de reconnaissance d'image. Donc des filtres peuvent être utilisés.
+*Les données GPS seront traitées directement car elles sont composées d'une latitude et d'une longitude dont nous allons nous servir pour le K-MEANS. 
+* Pour le traitement d'image nous allons utiliser un algorithme d'apprentissage par reconnaissance, des filtres peuvent donc être utilisés. Cela dépend de notre choix futur entre du machine learning ou du deep learning.
 
 ## **Le stockage des données**
 Pour le stockage de données deux solutions s'offraient à nous :
-* Stockage des données sur un service dédié à cela qui sera différent du service du traitement de données (K-means)
-* Stockage des données sur le service dédié au traitement (K-means).
+* Stockage des données sur un serveur dédié à cela qui sera différent du service du traitement de données (K-means)
+* Stockage des données sur le serveur dédié au traitement (K-means).
 
-Nous avons donc opté pour la deuxième solution pour le gain de temps que cela va induire sur l'exécution et pour la facilité de la mise en place
+Nous avons donc opté pour la deuxième solution pour le gain de temps que cela va induire sur l'exécution et pour la facilité de la mise en place. Les données étant directement traitées, nous n'avons pas besoin d'un calcul supplémentaire donc il n'est pas vraiment utile d'alourdir l'architecture.
 
 ## **Les traitements des données**
 <p align="center"> 

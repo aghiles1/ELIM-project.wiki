@@ -19,8 +19,8 @@
 </ul>
 
 #### Les traitements associés pour rendre l'information utilisable
-*Les données GPS seront traitées directement car elles sont composées d'une latitude et d'une longitude dont nous allons nous servir pour le K-MEANS. 
-* Pour le traitement d'image nous allons utiliser un algorithme d'apprentissage par reconnaissance, des filtres peuvent donc être utilisés. Cela dépend de notre choix futur entre du machine learning ou du deep learning.
+* Les données GPS seront traitées directement car elles sont composées d'une latitude et d'une longitude dont nous allons nous servir pour le K-MEANS. 
+* Pour le traitement d'image nous allons utiliser un algorithme d'apprentissage par reconnaissance, des filtres peuvent donc être utilisés. Cela dépend de notre choix futur entre de l'apprentissage supervisé ou non supervisé.
 
 ## **Le stockage des données**
 Pour le stockage de données deux solutions s'offraient à nous :
@@ -34,6 +34,6 @@ Nous avons donc opté pour la deuxième solution pour le gain de temps que cela 
 <img src="https://github.com/aghiles1/ELIM-project/blob/master/k-means.png" height="550">
 </p>
 
-Nous utilisant l'algorithme **K-means** pour la propagation de données
+Nous utilisons l'algorithme K-means pour la propagation de données, càd que quand un utilisateur partage avec un ami la position des champignons nous allons flouter les données. Cette dégradation de données s'accentue selon le degré d’amitié entre deux personne. Ex (voirs la figure et le scénario).
 
 ## **Interface utilisateur**

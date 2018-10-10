@@ -8,9 +8,9 @@ Ceci est le wiki du projet ELIM réalisé par Pierre BONNY, Aghiles DZIRI et Ken
 </p>
 
 ## Equipe 
-* Aghiles DZIRI aghiles.dziri@etu.unice.fr
-* Ken ROULAMELLAH ken.roulamellah@etu.univ-cotedazur.fr
-* Pierre BONNY pierre.bonny@etu.univ-cotedazur.fr
+* Aghiles DZIRI SI5 [IAM] aghiles.dziri@etu.unice.fr
+* Ken ROULAMELLAH SI5 [IHM] ken.roulamellah@etu.univ-cotedazur.fr
+* Pierre BONNY SI5 [IHM] pierre.bonny@etu.univ-cotedazur.fr
 
 ## Liens vers les autres pages
 [**architecture fonctionnelle**](https://github.com/aghiles1/ELIM-project/wiki/architecture-fonctionnelle)

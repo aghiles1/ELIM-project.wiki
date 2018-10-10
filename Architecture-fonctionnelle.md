@@ -5,7 +5,7 @@
 * Modification de la carte après calcule des K-MEANS et synchronisation avec la carte du client en utilisant une API REST
 
 ## **Diagramme de flux de données**
-<img src="https://github.com/aghiles1/ELIM-project/blob/master/assets/Diagramme_de_%20flux_de_donnees.png">
+<img src="https://github.com/aghiles1/ELIM-project/blob/master/assets/Diagramme_de_flux_de_donnees.png">
 
 ## **Les collectes d'informations**
 #### Capteurs utilisés 

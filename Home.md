@@ -21,6 +21,7 @@ Ceci est le wiki du projet ELIM réalisé par Pierre BONNY, Aghiles DZIRI et Ken
 
 [**Description du projet**](https://github.com/aghiles1/ELIM-project/wiki/Description-du-projet)
 
+[**Sprints**](https://github.com/aghiles1/ELIM-project/wiki/Sprints)
 
 ### Description de l'application :
 

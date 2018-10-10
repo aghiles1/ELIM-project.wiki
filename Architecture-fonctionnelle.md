@@ -34,4 +34,6 @@ Nous avons donc opté pour la deuxième solution pour le gain de temps que cela 
 <img src="https://github.com/aghiles1/ELIM-project/blob/master/k-means.png" height="550">
 </p>
 
+Nous utilisant l'algorithme **K-means** pour la propagation de données
+
 ## **Interface utilisateur**

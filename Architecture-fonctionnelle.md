@@ -41,3 +41,4 @@ Nous avons donc opté pour la deuxième solution pour le gain de temps que cela 
 Nous utilisons l'algorithme **K-means** pour la propagation de données, càd que quand un utilisateur partage avec un ami la position des champignons nous allons flouter les données. Cette dégradation de données s'accentue selon le degré d’amitié entre deux personne. Ex (voirs la figure et le scénario).
 
 ## **Interface utilisateur**
+Dans l'interface utilisateur une carte sera afficher. Cette carte contiendra les zones où se trouvent les champignons avec un code couleur pour indiquer l'espèce. Bien sûr l'interface permettra aussi le partage de positions avec des amis sur l'application.

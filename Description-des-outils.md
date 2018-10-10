@@ -11,7 +11,7 @@ Nous avons choisi de développer notre application sous React Native, afin d'avo
 * Conception architecturale : **Visual Paradigm**
 
 ## **GANTT**
-Utilisation Excel pour le Gantt
+Gantt Project (https://sourceforge.net/projects/ganttproject/)
 ## **Les outils de développement**
 * Langage de programmation : **React Native**
 * IDE : **WebStorm** (jetBrains)

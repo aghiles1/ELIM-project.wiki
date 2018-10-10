@@ -36,6 +36,6 @@ Nous avons donc opté pour la deuxième solution pour le gain de temps que cela 
 <img src="https://github.com/aghiles1/ELIM-project/blob/master/k-means.png" height="550">
 </p>
 
-Nous utilisons l'algorithme K-means pour la propagation de données, càd que quand un utilisateur partage avec un ami la position des champignons nous allons flouter les données. Cette dégradation de données s'accentue selon le degré d’amitié entre deux personne. Ex (voirs la figure et le scénario).
+Nous utilisons l'algorithme **K-means** pour la propagation de données, càd que quand un utilisateur partage avec un ami la position des champignons nous allons flouter les données. Cette dégradation de données s'accentue selon le degré d’amitié entre deux personne. Ex (voirs la figure et le scénario).
 
 ## **Interface utilisateur**

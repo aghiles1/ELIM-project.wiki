@@ -27,7 +27,7 @@ Pour le stockage de données deux solutions s'offraient à nous :
 * Stockage des données sur un service dédié à cela qui sera différent du service du traitement de données (K-means)
 * Stockage des données sur le service dédié au traitement (K-means).
 
-Nous avons donc opté pour la deuxième solution pour le gain de temps que cela va induire sur l'exécution et pour la facilité de mise en place
+Nous avons donc opté pour la deuxième solution pour le gain de temps que cela va induire sur l'exécution et pour la facilité de la mise en place
 
 ## **Les traitements des données**
 <p align="center"> 

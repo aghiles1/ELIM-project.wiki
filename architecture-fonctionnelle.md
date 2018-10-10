@@ -8,4 +8,8 @@
 ## **Les collectes d'informations**
 ## **Le stockage des données**
 ## **Les traitements des données**
+<p align="center"> 
+<img src="https://github.com/aghiles1/ELIM-project/blob/master/k-means.png" height="550">
+</p>
+
 ## **Interface utilisateur**

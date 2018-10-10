@@ -1,10 +1,26 @@
 
 
 Ceci est le wiki du projet ELIM réalisé par Pierre BONNY, Aghiles DZIRI et Ken ROULAMELLAH
-
+# ShroomGo
+## Aide pour cueilleurs de champignons 
 <p align="center"> 
 <img src="https://github.com/aghiles1/ELIM-project/blob/master/shroomGo.png" width="300">
 </p>
+
+## Equipe 
+* Aghiles DZIRI aghiles.dziri@etu.unice.fr
+* Ken ROULAMELLAH ken.roulamellah@etu.univ-cotedazur.fr
+* Pierre BONNY pierre.bonny@etu.univ-cotedazur.fr
+
+## Liens vers les autres pages
+[**architecture fonctionnelle**](https://github.com/aghiles1/ELIM-project/wiki/architecture-fonctionnelle)
+
+[**Description des outils**](https://github.com/aghiles1/ELIM-project/wiki/Description-des-outils)
+
+[**Description du modèle de déploiement**](https://github.com/aghiles1/ELIM-project/wiki/Description-du-mod%C3%A8le-de-d%C3%A9ploiement)
+
+[**Description du projet**](https://github.com/aghiles1/ELIM-project/wiki/Description-du-projet)
+
 
 ### Description de l'application :
 

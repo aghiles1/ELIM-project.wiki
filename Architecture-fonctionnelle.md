@@ -5,7 +5,7 @@
 * Modification de la carte après calcule des K-MEANS et synchronisation avec la carte du client en utilisant une API REST
 
 ## **Diagramme de flux de données**
-<img src="https://github.com/aghiles1/ELIM-project/blob/master/assets/diagramme_de_flux_de_donnees.png">
+<img src="https://github.com/aghiles1/ELIM-project/blob/master/ReactProject/assets/diagramme_de_flux_de_donnees.png">
 
 * L'information sur une découverte de champignon est composée de sa coordonnée GPS, de la liste des amis à qui partager l'information et d'une chaine de caractères représentant son espèce ou d'une photo à identifier. Ensuite nous donnerons à notre algorithme de traitement une coordonnée GPS  ou des zones à champignon préalablement calculées. Une zone à champignon sera composée d'un point GPS représentant le centre de la zone, d'un rayon en kilomètres et d'une espèce de champignon (chaine de caractères ou photo traitée). A noter que l'utilisateur peut demander la localisation de tous les types de champignons, à ce moment l'algorithme de K-MEANS prendra en compte toutes les espèces pour faire les zones. L'utilisateur pourra savoir en cliquant sur une zone, quelles espèces sont présentes.
 

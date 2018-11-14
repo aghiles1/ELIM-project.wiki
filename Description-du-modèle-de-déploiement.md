@@ -6,5 +6,5 @@
 # **Diagramme de déploiement :**
 
 <p align="center"> 
-<img src="https://github.com/aghiles1/ELIM-project/blob/master/assets/diagramme_de_deploiment.png" width="900">
+<img src="https://github.com/aghiles1/ELIM-project/blob/master/ReactProject/assets/diagramme_de_deploiment.png" width="900">
 </p>

@@ -4,7 +4,7 @@ Ceci est le wiki du projet ELIM réalisé par Pierre BONNY, Aghiles DZIRI et Ken
 # ShroomGo
 ## Aide pour cueilleurs de champignons 
 <p align="center"> 
-<img src="https://github.com/aghiles1/ELIM-project/blob/master/shroomGo.png" width="300">
+<img src="https://github.com/aghiles1/ELIM-project/blob/master/ReactProject/assets/shroomGo.png" width="300">
 </p>
 
 ## Equipe 
